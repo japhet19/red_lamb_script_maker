@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*~
+
+# IDE
+.idea/
+.vscode/
+*.sublime-*
+
+# Keep outputs tracked (they're the valuable work product)
+# But ignore any temp/cache files in outputs
+outputs/**/*.tmp
+outputs/**/*.cache
+
+# Claude Code local settings (keep commands, ignore local settings)
+.claude/settings.local.json
