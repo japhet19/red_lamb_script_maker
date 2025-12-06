@@ -57,7 +57,7 @@ When generating scripts, enforce these critical rules:
 
 | Path | Purpose |
 |------|---------|
-| `protocol/poppy-v11.md` | Complete POPPY Protocol (1.8MB master reference) |
+| `protocol/poppy-v12.md` | Complete POPPY Protocol (Tabs 0-7, deterministic engine) |
 | `outputs/` | Generated scripts (organized by story-date) |
 | `templates/` | Production sheet templates |
 
@@ -78,19 +78,17 @@ outputs/[story-name-kebab-case]-[YYYY-MM-DD]/
 
 **ALWAYS read the full protocol** when generating scripts:
 ```
-@protocol/poppy-v11.md
+@protocol/poppy-v12.md
 ```
 
 The protocol contains detailed rules for:
-- TAB 0: Auto-start instructions and mode selection
-- TAB 3: Image + Action prompt system
-- TAB 4: Dialogue system and limits
-- TAB 5: Full script template structure
-- TAB 7: Thumbnail CTR optimization
-- TAB 10: Music cue placement
-- TAB 20-B: Divine action templates
-- TAB 21: Studio camera positioning
-- And many more specialized tabs...
+- TAB 0: Ultra-strict deterministic mode + initial greeting protocol
+- TAB 1: Character setup protocol
+- TAB 2: Global format rules (spacing, word limits, SFX, tool separation)
+- TAB 3: Option selection logic (Interview, Quiz, Thumbnail)
+- TAB 4-6: Section-specific rules
+- TAB 7: Transition and quiz systems
+- Appendix A: Elijah Script as structural blueprint
 
 ## Self-Modification
 

@@ -21,7 +21,7 @@ Examples:
 ## Step 2: Read the Full Protocol
 
 Load the complete protocol to search for relevant sections:
-@protocol/poppy-v11.md
+@protocol/poppy-v12.md
 
 ## Step 3: Locate the Relevant Section
 
@@ -74,7 +74,7 @@ If user says "no" or provides feedback:
 
 Only after user confirms "yes":
 
-1. Edit `protocol/poppy-v11.md` with the approved change
+1. Edit `protocol/poppy-v12.md` with the approved change
 2. Update the version number in the protocol header (e.g., v11.0.0 → v11.0.1)
 3. Update the "Last modified" date
 

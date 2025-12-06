@@ -12,7 +12,7 @@ Provide the path (e.g., `outputs/david-goliath-2024-12-03/full_script.md`)
 
 Then read both:
 - The script file
-- @protocol/poppy-v11.md (for reference)
+- @protocol/poppy-v12.md (for reference)
 
 ## Step 2: Run Validation Checks
 

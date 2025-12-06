@@ -5,14 +5,14 @@ Generate a complete YouTube script for Red Lamb Stories following the POPPY Prot
 ## Step 1: Read the Protocol
 
 First, read the complete POPPY Protocol to understand all rules:
-@protocol/poppy-v11.md
+@protocol/poppy-v12.md
 
 Pay special attention to:
-- TAB 0: Auto-start instructions
-- TAB 3: Image + Action prompt system
-- TAB 4: Dialogue system and HeyGen limits
-- TAB 5: Full script template (Interview Format)
-- TAB 24-F: Remi Solo Faith Quiz (if Option 2 selected)
+- TAB 0: Ultra-strict deterministic mode + initial greeting protocol
+- TAB 1: Character setup protocol
+- TAB 2: Global format rules (spacing, word limits, SFX, tool separation)
+- TAB 3: Option selection logic (Interview, Quiz, Thumbnail)
+- Appendix A: Elijah Script as structural blueprint
 
 ## Step 2: Ask for Script Type
 
